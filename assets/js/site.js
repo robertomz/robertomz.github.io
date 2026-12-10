@@ -11,60 +11,70 @@
 
   /* ---------- i18n: English lives in the HTML; Spanish here (addresses the reader as "usted"). ---------- */
   var ES = {
-    skip: "Ir al contenido", navAbout: "Sobre mí", navExp: "Experiencia", navSkills: "Habilidades", navWork: "Trabajo", navContact: "Contacto", navCv: "CV",
-    heroLabel: "Disponible para trabajo remoto — horario US Central",
+    skip: "Ir al contenido", navProblems: "Problemas", navServices: "Servicios", navWork: "Trabajo", navProcess: "Proceso", navAbout: "Sobre mí", navCta: "Hablemos",
+    heroLabel: "Tomando proyectos nuevos — desde Honduras para cualquier lugar",
     hi: "Hola, soy",
-    heroRole: "Ingeniero de Software Full Stack — backend, arquitectura de bases de datos y sistemas cloud.",
-    heroSub: "Desde hace casi cuatro años construyo el software con el que las empresas trabajan cada día: contabilidad, banca, RRHH, help desk y operaciones. Me gusta la parte donde el software se encuentra con cómo funciona de verdad un negocio.",
-    ctaCv: "Descargar mi CV",
-    metaBased: "Desde", metaExp: "Experiencia", metaExpV: "~4 años", metaLang: "Idiomas", metaLangV: "Español · Inglés C1", metaWork: "Modalidad", metaWorkV: "Remoto · Híbrido",
-    aboutLabel: "(01) — Sobre mí",
-    statement: "Empecé en la oficina, haciendo reportes y dando seguimiento a solicitudes. Ahí aprendí cómo funcionan de verdad las finanzas, RRHH y las operaciones. Hoy construyo los sistemas que usan esos equipos, desde la base de datos hasta la última pantalla.",
-    about1: "Mi fuerte es el backend: modelos de datos, procedimientos almacenados, APIs, validaciones y las reglas de negocio que mantienen los números correctos. También despliego y cuido lo que construyo en servidores AWS y Linux.",
-    about2: "Buena parte de mi trabajo es modernización: llevar sistemas de escritorio viejos y hojas de Excel a la web sin detener el negocio. Escribo en inglés y español y explico decisiones técnicas a personas que no son técnicas.",
-    n1: "años construyendo software de negocio", n2: "módulos entregados en una plataforma que se usa a diario", n3: "pantallas de ejemplo que puede abrir y probar", n4: "nivel de inglés, certificado EF SET",
-    expLabel: "(02) — Experiencia", expT1: "De la oficina", expT2: "a los sistemas que la mueven.",
-    e1d: "Dic 2022 — Actualidad", e1t: "Ingeniero de Software Full Stack",
-    e1a: "Desarrollo y mantengo aplicaciones empresariales con Django, Laravel, SQL Server, MySQL, JavaScript e Ionic.",
-    e1b: "Diseño estructuras de base de datos, procedimientos almacenados y flujos confiables para finanzas, contabilidad, RRHH, help desk y operaciones.",
-    e1c: "Construyo APIs seguras que conectan aplicaciones web y móviles con sistemas internos y legados.",
-    e1e: "Despliego, respaldo y resuelvo incidentes en AWS (EC2, S3, Lightsail) y Ubuntu Server.",
-    e2d: "Ene 2022 — Dic 2022", e2t: "Asistente de Soporte de Oficina",
-    e2a: "Reportes, validación de datos, flujos de oficina y seguimiento a usuarios.",
-    e2b: "Conocí de primera mano cómo funcionan finanzas, RRHH, soporte y operaciones, lo que después dio forma al software que diseño.",
-    e3d: "Educación", e3t: "Ingeniería en Computación",
-    e3a: "Clases completadas; título en proceso.", e3b: "EF SET English Certificate 62/100, C1 Advanced.",
-    e3c: "UI/UX Design Hybrid, de Figma a HTML, CSS y JavaScript (Udemy). Talleres de liderazgo y relaciones interpersonales.",
-    skLabel: "(03) — Habilidades", skT1: "Lo que aporto", skT2: "a un equipo.",
-    k1t: "Backend", k1d: "Lógica de negocio, autenticación, validación y capas de servicio que aguantan el uso diario.",
-    k2t: "Bases de datos", k2d: "Diseño de esquemas, procedimientos almacenados, optimización de consultas y reportes con totales confiables.",
-    k3t: "Cloud y servidores", k3d: "Despliegues, respaldos y solución de problemas en producción, con pipelines automáticos.",
-    k4t: "Plataformas de negocio", k4d: "Contabilidad, banca, RRHH, help desk y módulos tipo ERP para equipos no técnicos.", k4g: "Finanzas · RRHH · Service desk · Operaciones",
-    k5t: "Modernización", k5d: "Bases de datos legadas conectadas por APIs y migradas paso a paso a web y móvil.",
-    k6t: "Front end", k6d: "Pantallas claras para el trabajo diario: tablas, tableros, formularios y vistas móviles, en tema claro y oscuro.",
-    workLabel: "(04) — Trabajo", workT1: "Business UI Gallery.", workT2: "Treinta y siete pantallas para probar.",
+    heroRole: "Convierto las partes lentas y manuales de su negocio en software que simplemente funciona.",
+    heroSub: "Inventario que cuadra, pedidos que no se pierden, reportes que se arman solos y expedientes en vez de carpetas de papel. Sistemas web, páginas y automatizaciones, desde la base de datos hasta la última pantalla.",
+    ctaProblem: "Cuénteme su problema", ctaWork: "Ver mi trabajo", ctaCv: "Descargar mi CV",
+    metaBased: "Desde", metaHours: "Horario", metaHoursV: "El mismo que US Central", metaLang: "Idiomas", metaLangV: "Español · Inglés C1", metaReply: "Respuesta", metaReplyV: "En un día hábil",
+    mq1: "Sistemas de negocio", mq2: "Páginas web", mq3: "Tableros", mq4: "Automatizaciones", mq5: "Expedientes", mq6: "Modernización",
+    prLabel: "(01) — ¿Le suena?", prT1: "Si alguna vez dijo una de estas,", prT2: "le puedo ayudar.",
+    fix: "La solución",
+    q1: "“Contamos el inventario a mano y nunca cuadra.”", a1: "Existencias por bodega con cada entrada, venta y traslado registrado, para saber a dónde fue cada unidad.",
+    q2: "“Los pedidos llegan por WhatsApp y algunos se pierden.”", a2: "Una página de pedidos o reservas que usan sus clientes, y que cae directo en una lista para su equipo.",
+    q3: "“El reporte del mes nos toma tres días en Excel.”", a3: "Un tablero que se actualiza solo, con totales que siguen cada filtro.",
+    q4: "“Los expedientes son carpetas de papel en un archivo.”", a4: "Expedientes con historial, adjuntos y alertas, que se encuentran en segundos desde cualquier dispositivo.",
+    q5: "“Nuestro sistema solo corre en esa computadora vieja.”", a5: "Llevado a la web un área a la vez, sin perder datos ni detener el negocio.",
+    q6: "“Escribimos los mismos datos en tres lugares distintos.”", a6: "Una automatización que los pasa por usted en segundos y deja registro de cada vez.",
+    statement: "La mayoría de negocios no necesita un ERP gigante. Necesita que el proceso que se come su semana deje de vivir en un Excel, un cuaderno y un grupo de WhatsApp.",
+    svLabel: "(02) — Lo que construyo", svT1: "Una sola persona para todo el trabajo,", svT2: "de la base de datos a la pantalla.",
+    s1t: "Sistemas de negocio", s1d: "Inventario, ventas, compras, contabilidad, planilla, cuentas por cobrar y por pagar, hechos según cómo ya trabaja su equipo.",
+    s2t: "Páginas que venden", s2d: "Reservas, pedidos, catálogos y formularios que atienden a sus clientes a las 11 p. m. y llegan directo a su sistema.",
+    s3t: "Tableros y reportes", s3d: "Sus números clave en una pantalla, actualizados solos, con una nota corta de cómo se calcula cada uno.",
+    s4t: "Expedientes", s4d: "Clínicas, oficinas y servicios: clientes o pacientes, citas, archivos y alertas en un solo lugar seguro.",
+    s5t: "Automatizaciones", s5d: "El copiar y pegar entre hojas, correos y sistemas, hecho por el software y con registro.",
+    s6t: "Modernización", s6d: "Programas de escritorio viejos y hojas de cálculo llevados a la nube, paso a paso, mientras el negocio sigue funcionando.",
+    workLabel: "(03) — Trabajo", workT1: "Business UI Gallery.", workT2: "Treinta y siete pantallas para probar.",
     w1t: "Tablero de la clínica", w1d: "El día de un vistazo: citas, tiempo de espera y ausencias, cada uno comparado con el día anterior.",
     w2t: "Expediente clínico", w2d: "Una receta se rechaza si el paciente es alérgico al medicamento.",
     w3t: "Citas", w3d: "Una agenda que nunca permite dos citas en el mismo espacio.",
     weT1: "Ventas, inventario, contabilidad, planilla, clínicas y TI.", weT2: "Tema claro y oscuro, inglés y español.",
     openGallery: "Abrir la galería", seeCode: "Ver el código",
-    svLabel: "(05) — Freelance", svT1: "¿Lo necesita para su negocio?", svT2: "También lo construyo.",
-    p1t: "Sistemas de negocio", p1d: "Inventario, ventas, compras, contabilidad o planilla, hechos según cómo ya trabaja su equipo.", p1w: "Sistema",
-    p2t: "Páginas con reservas o pedidos", p2d: "Un sitio rápido donde sus clientes reservan o piden, con una página de administración sencilla.", p2w: "Página web",
-    p3t: "Tableros y automatizaciones", p3d: "Números que se actualizan solos, y el copiar y pegar hecho por el software.", p3w: "Datos",
-    p4t: "Excel o sistema viejo → aplicación web", p4d: "La hoja o el programa viejo que maneja su semana, llevado a la web sin perder datos.", p4w: "Modernización",
-    ctLabel: "(06) — Contacto", ct1: "Trabajemos", ct2: "juntos.",
-    ctSub: "¿Busca a alguien para un puesto remoto o necesita un sistema para su negocio? Escríbame y le respondo en un día hábil, en inglés o español.",
-    copy: "Copiar correo", fName: "Su nombre", fEmail: "Correo", fNeed: "¿De qué se trata?", fMsg: "Su mensaje",
-    o1: "Un puesto remoto en mi equipo", o2: "Un sistema para mi negocio", o3: "Una página con reservas o pedidos", o4: "Un tablero o automatización", o5: "Otra cosa",
+    procLabel: "(04) — Cómo trabajaríamos", procT1: "Primero un alcance claro.", procT2: "Después algo que puede usar cada dos semanas.",
+    p1t: "Conversar", p1d: "Una llamada gratis sobre el proceso que más tiempo le cuesta. Sin tecnicismos.",
+    p2t: "Planear", p2d: "Un plan escrito con alcance, tiempos y precio fijo, antes de escribir código.",
+    p3t: "Construir", p3d: "Pantallas funcionando cada dos semanas, probadas con sus datos reales y su equipo.",
+    p4t: "Entregar y acompañar", p4d: "Sus datos migrados con cuidado, respaldos listos y ayuda cuando algo necesite cambiar.",
+    aboutLabel: "(05) — Sobre mí", abT1: "Aprendí el negocio", abT2: "antes de escribir el código.",
+    about1: "Empecé en una oficina, haciendo reportes y dando seguimiento a solicitudes. Ahí vi cómo funcionan de verdad las finanzas, RRHH y las operaciones, y cuánto tiempo se pierde en hojas de Excel y papeles.",
+    about2: "Desde hace casi cuatro años construyo los sistemas que esos equipos usan a diario: contabilidad, banca, RRHH, help desk y operaciones. Cuido los detalles que mantienen los números correctos y explico las decisiones técnicas en palabras sencillas.",
+    n1: "años construyendo software de negocio", n2: "módulos entregados en una plataforma que se usa a diario", n3: "pantallas de ejemplo que puede abrir y probar", n4: "días entre entregas que puede probar",
+    expLabel: "(06) — Experiencia", expT1: "De la oficina", expT2: "a los sistemas que la mueven.",
+    e1d: "Dic 2022 — Actualidad", e1t: "Ingeniero de Software Full Stack", e1o: "Desarrollo interno · Honduras",
+    e1a: "Desarrollo y mantengo aplicaciones empresariales con Django, Laravel, SQL Server, MySQL, JavaScript e Ionic.",
+    e1b: "Diseño bases de datos, procedimientos almacenados y flujos confiables para finanzas, contabilidad, RRHH, help desk y operaciones.",
+    e1c: "Construyo APIs seguras que conectan aplicaciones web y móviles con sistemas internos y legados.",
+    e1e: "Despliego, respaldo y resuelvo incidentes en AWS (EC2, S3, Lightsail) y Ubuntu Server.",
+    e2d: "Ene 2022 — Dic 2022", e2t: "Asistente de Soporte de Oficina", e2o: "Administración · Honduras",
+    e2a: "Reportes, validación de datos, flujos de oficina y seguimiento a usuarios.",
+    e2b: "Conocí de primera mano cómo funcionan finanzas, RRHH, soporte y operaciones, lo que después dio forma al software que diseño.",
+    e3d: "Educación", e3t: "Ingeniería en Computación",
+    e3a: "Clases completadas; título en proceso.", e3b: "EF SET English Certificate 62/100, C1 Advanced.",
+    e3c: "UI/UX Design Hybrid, de Figma a HTML, CSS y JavaScript (Udemy).",
+    stackLabel: "Herramientas que uso", hiring: "¿Arma un equipo remoto? También estoy abierto a puestos de tiempo completo.",
+    ctLabel: "(07) — Contacto", ct1: "¿Qué le está", ct2: "frenando?",
+    ctSub: "Cuénteme qué proceso le quita más tiempo a su equipo. La primera llamada es gratis y respondo en un día hábil, en inglés o español.",
+    copy: "Copiar correo", fName: "Su nombre", fEmail: "Correo", fNeed: "¿Qué necesita?", fMsg: "Cuénteme del proceso",
+    o1: "Un sistema para mi negocio", o2: "Una página con reservas o pedidos", o3: "Un tablero o reportes", o4: "Una automatización", o5: "Llevar un sistema viejo a la web", o6: "Un puesto remoto en mi equipo", o7: "Otra cosa",
     send: "Enviar mensaje", formNote: "Se abre su aplicación de correo con el mensaje listo para enviar.",
-    footRole: "Ingeniero de Software Full Stack · Python / Django", footLoc: "Choluteca, Honduras · UTC-6", toTop: "Volver arriba ↑",
+    footRole: "Software a la medida para negocios · Full Stack Engineer", footLoc: "Choluteca, Honduras · UTC-6", toTop: "Volver arriba ↑",
     tCopied: "Correo copiado", tCopyFail: "No se pudo copiar; el correo está en pantalla", eReq: "Este campo es obligatorio.", eEmail: "Escriba un correo válido, como nombre@empresa.com.",
-    mailSubject: "Contacto", mailHello: "Hola Roberto,"
+    mailSubject: "Proyecto", mailHello: "Hola Roberto,"
   };
   var EN = {};
   $$("[data-i18n]").forEach(function (el) { EN[el.dataset.i18n] = el.innerHTML; });
-  Object.assign(EN, { tCopied: "Email copied", tCopyFail: "Couldn't copy; the address is on screen", eReq: "This field is required.", eEmail: "Enter a valid email, like name@company.com.", mailSubject: "Contact", mailHello: "Hi Roberto," });
+  Object.assign(EN, { tCopied: "Email copied", tCopyFail: "Couldn't copy; the address is on screen", eReq: "This field is required.", eEmail: "Enter a valid email, like name@company.com.", mailSubject: "Project", mailHello: "Hi Roberto," });
   var lang = store("rm-lang") === "es" ? "es" : "en";
   function t(k) { return (lang === "es" ? ES : EN)[k] || EN[k] || k; }
   function applyLang() {
@@ -259,6 +269,10 @@
     gsap.from(el.children, { y: 50, autoAlpha: 0, duration: 1.2, stagger: 0.1, ease: "expo.out", scrollTrigger: { trigger: el, start: "top 82%" } });
     ScrollTrigger.create({ trigger: el, start: "top 70%", onEnter: function () { el.classList.add("is-on"); }, onLeaveBack: function () { el.classList.remove("is-on"); } });
   });
+  gsap.to("#steps", { "--line-p": 1, ease: "none", scrollTrigger: { trigger: "#steps", start: "top 80%", end: "bottom 60%", scrub: true } });
+  gsap.from(".step", { y: 50, autoAlpha: 0, duration: 1.1, stagger: 0.14, ease: "expo.out", scrollTrigger: { trigger: "#steps", start: "top 80%" } });
+  ScrollTrigger.batch(".prob", { start: "top 88%", once: true, onEnter: function (els) { gsap.from(els, { y: 60, autoAlpha: 0, rotate: 1.5, duration: 1.2, stagger: 0.1, ease: "expo.out" }); } });
+  gsap.from(".chips li", { y: 20, autoAlpha: 0, duration: 0.8, stagger: 0.03, ease: "expo.out", scrollTrigger: { trigger: ".chips", start: "top 88%" } });
   gsap.from(".about-grid p", { y: 40, autoAlpha: 0, duration: 1.2, stagger: 0.12, ease: "expo.out", scrollTrigger: { trigger: ".about-grid", start: "top 85%" } });
   gsap.from(".channel", { x: -40, autoAlpha: 0, duration: 1, stagger: 0.08, ease: "expo.out", scrollTrigger: { trigger: ".channels", start: "top 85%" } });
 
