@@ -1,0 +1,8 @@
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:90px}body{font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%}
+img,svg{max-width:100%;display:block}button,select,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid var(--foco);outline-offset:3px}
+.w{max-width:1120px;margin:auto;padding:0 20px}.aviso{background:#111;color:#fff;font-size:15px;text-align:center;padding:8px 16px}.aviso a{color:#ffd37a;font-weight:700;display:inline-block;padding:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:10px 24px;border:0;border-radius:var(--r);background:var(--p);color:var(--sp);font-weight:700;text-decoration:none;text-align:center;transition:filter .18s}.btn:hover{filter:brightness(1.1)}.btn[disabled]{opacity:.5;cursor:not-allowed}
+nav .w{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:74px}nav .ls{display:flex;gap:24px;align-items:center}nav .ls a:not(.btn){text-decoration:none;font-weight:600;padding:10px 0}
+@media(max-width:760px){nav .ls a:not(.btn){display:none}nav .btn{padding:8px 16px;min-height:46px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
