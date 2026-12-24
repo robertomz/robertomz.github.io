@@ -47,6 +47,11 @@
     w3t: "Citas", w3d: "Una agenda que nunca permite dos citas en el mismo espacio.",
     weT1: "Ventas, inventario, contabilidad, planilla, clínicas y TI.", weT2: "Tema claro y oscuro, inglés y español.",
     openGallery: "Abrir la galería", seeCode: "Ver el código",
+    apLabel: "Apps móviles", apT1: "Pida en un teléfono.", apT2: "Atienda el negocio en el otro.",
+    ap1: "Agregue un plato como cliente. La app lo detiene cuando ya no hay existencias.", ap2: "Envíe el pedido y vea cómo le llega al negocio.", ap3: "Avance el pedido ahí y el cliente ve cada paso.", ap4: "Cambie a Empleado: el total de ventas desaparece.",
+    apNote: "Hice esta demostración para esta página, con datos de ejemplo. En proyectos de equipo he construido pantallas reales de pedidos, rastreo y ventas con Ionic, Django y SQL Server.", apC: "Cliente", apB: "Negocio",
+    smLabel: "Páginas web", smT1: "Tres páginas de muestra,", smT2: "cada una con su carácter.",
+    sm1t: "Restaurante", sm1d: "El cliente arma su pedido y lo envía con el total.", sm2t: "Clínica", sm2d: "El paciente elige servicio, día y hora, y lo guarda en su calendario.", sm3t: "Taller", sm3d: "El cliente toca partes de un pickup para pedir su cotización.",
     procLabel: "Cómo funciona un proyecto", procT1: "Primero un alcance claro.", procT2: "Después algo que puede usar cada dos semanas.",
     p1t: "Conversar", p1d: "Una llamada gratis sobre el proceso que más tiempo le cuesta. Sin tecnicismos.",
     p2t: "Planear", p2d: "Un plan escrito con alcance, tiempos y precio fijo, antes de escribir código.",
@@ -228,6 +233,7 @@
       .to(".stat", { autoAlpha: 1, y: 0, duration: 1, stagger: 0.08 }, 0.9)
       .to(".wa-float", { autoAlpha: 1, y: 0, duration: 1 }, 1.3);
     $$("[data-count]").forEach(function (el) {
+      el.textContent = "0";
       var o = { v: 0 };
       tl.to(o, { v: +el.dataset.count, duration: 2, ease: "power3.out", onUpdate: function () { el.textContent = Math.round(o.v); } }, 1);
     });
@@ -261,7 +267,7 @@
     var dist = function () { return Math.max(0, track.scrollWidth - window.innerWidth); };
     gsap.to(track, {
       x: function () { return -dist(); }, ease: "none",
-      scrollTrigger: { trigger: "#workPin", start: "top top", end: function () { return "+=" + dist(); }, scrub: 1, pin: true, invalidateOnRefresh: true, anticipatePin: 1 }
+      scrollTrigger: { trigger: "#workPin", start: "top top", end: function () { return "+=" + dist() * 0.55; }, scrub: 1, pin: true, invalidateOnRefresh: true, anticipatePin: 1 }
     });
   });
   mm.add("(max-width: 760px)", function () {
@@ -286,9 +292,12 @@
   });
 
   /* Cards in batches. */
-  [".way", ".prob", ".xp"].forEach(function (sel) {
+  [".way", ".prob", ".xp", ".sample"].forEach(function (sel) {
     ScrollTrigger.batch(sel, { start: "top 90%", once: true, onEnter: function (els) { gsap.from(els, { y: 60, autoAlpha: 0, duration: 1.2, stagger: 0.1, ease: "expo.out" }); } });
   });
+
+  /* App demo: the phones come in from below, one after the other. */
+  gsap.from(".phone", { y: 160, rotation: function (i) { return i ? 8 : -8; }, autoAlpha: 0, duration: 1.4, stagger: 0.15, ease: "expo.out", scrollTrigger: { trigger: "#phones", start: "top 85%" } });
 
   /* Process line. */
   gsap.to("#steps", { "--line-p": 1, ease: "none", scrollTrigger: { trigger: "#steps", start: "top 80%", end: "bottom 60%", scrub: true } });

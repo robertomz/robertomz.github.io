@@ -101,9 +101,9 @@
 
       <div class="wrap">
         <div class="stats">
-          <div class="stat"><b><span data-count="4">0</span><i>+</i></b><span data-i18n="st1">Years building business software</span></div>
-          <div class="stat"><b><span data-count="20">0</span><i>+</i></b><span data-i18n="st2">Modules shipped and used every day</span></div>
-          <div class="stat"><b><span data-count="37">0</span></b><span data-i18n="st3">Example screens you can try</span></div>
+          <div class="stat"><b><span data-count="4">4</span><i>+</i></b><span data-i18n="st1">Years building business software</span></div>
+          <div class="stat"><b><span data-count="20">20</span><i>+</i></b><span data-i18n="st2">Modules shipped and used every day</span></div>
+          <div class="stat"><b><span data-count="37">37</span></b><span data-i18n="st3">Example screens you can try</span></div>
           <div class="stat"><b>2</b><span data-i18n="st4">Languages: Spanish native, English B2</span></div>
         </div>
       </div>
@@ -232,6 +232,46 @@
               <a class="btn btn-outline magnetic" href="https://github.com/robertomz/business-ui-gallery" data-cursor="code"><span data-i18n="seeCode">See the code</span></a>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ APPS ============ -->
+    <section class="section" id="apps">
+      <div class="wrap apps-grid">
+        <div class="apps-copy">
+          <p class="eyebrow" data-i18n="apLabel">Mobile apps</p>
+          <h2 class="sec-title"><span data-i18n="apT1">Order on one phone.</span> <em data-i18n="apT2">Run the business on the other.</em></h2>
+          <ol>
+            <li data-i18n="ap1">Add a plate as a customer. The app stops you when the stock runs out.</li>
+            <li data-i18n="ap2">Send the order and watch it arrive at the business.</li>
+            <li data-i18n="ap3">Move it forward there, and the customer sees each step.</li>
+            <li data-i18n="ap4">Switch to Staff: the sales total disappears.</li>
+          </ol>
+          <p class="note" data-i18n="apNote">I made this demo for this page, with sample data. In team projects I've built the real thing: order, tracking and sales screens with Ionic, Django and SQL Server.</p>
+        </div>
+        <div>
+          <div class="app-tabs" id="appTabs"><button type="button" aria-pressed="true" data-i18n="apC">Customer</button><button type="button" aria-pressed="false"><span data-i18n="apB">Business</span><i id="tabDot" hidden></i></button></div>
+          <div class="phones" id="phones">
+            <figure class="phone" style="margin-inline:0"><figcaption class="label" data-i18n="apC">Customer</figcaption><div class="phone-case"><div class="phone-screen" id="phoneCustomer"></div></div></figure>
+            <figure class="phone" style="margin-inline:0"><figcaption class="label" data-i18n="apB">Business</figcaption><div class="phone-case"><div class="phone-screen" id="phoneStore"></div></div></figure>
+          </div>
+          <p class="sr" id="appLive" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SAMPLES ============ -->
+    <section class="section section-tight" id="samples">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow" data-i18n="smLabel">Websites</p>
+          <h2 class="sec-title"><span data-i18n="smT1">Three sample sites,</span> <em data-i18n="smT2">each with its own character.</em></h2>
+        </header>
+        <div class="samples">
+          <a class="sample" href="muestras/restaurante.html" data-cursor="view"><span class="sample-img"><img src="muestras/capturas/restaurante-pc.webp" alt="" loading="lazy"></span><h3 data-i18n="sm1t">Restaurant</h3><p data-i18n="sm1d">Customers build an order and send it with the total. In Spanish.</p></a>
+          <a class="sample" href="muestras/clinica.html" data-cursor="view"><span class="sample-img"><img src="muestras/capturas/clinica-pc.webp" alt="" loading="lazy"></span><h3 data-i18n="sm2t">Clinic</h3><p data-i18n="sm2d">Patients pick a service, a day and a time, and save it to their calendar. In Spanish.</p></a>
+          <a class="sample" href="muestras/taller.html" data-cursor="view"><span class="sample-img"><img src="muestras/capturas/taller-pc.webp" alt="" loading="lazy"></span><h3 data-i18n="sm3t">Auto shop</h3><p data-i18n="sm3d">Drivers tap parts of a pickup to get a quote. In Spanish.</p></a>
         </div>
       </div>
     </section>
@@ -386,5 +426,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
   <script src="assets/js/site.js"></script>
+  <script src="assets/js/app-demo.js"></script>
 </body>
 </html>

@@ -14,7 +14,7 @@ function contar(el,a){
 let lenis=null;
 const irA=y=>lenis?lenis.scrollTo(y,{duration:1.1}):scrollTo({top:y,behavior:MOV?'smooth':'auto'});
 // Sección fija por escenas: el cambio corre completo al cruzar cada punto, nunca queda a medias.
-function escenas(el,n,cambia,largo=.85){
+function escenas(el,n,cambia,largo=.3){
   let a=0;
   const st=ScrollTrigger.create({trigger:el,start:'top top',end:()=>'+='+innerHeight*largo*n,pin:true,invalidateOnRefresh:true,onUpdate:s=>{const i=Math.min(n-1,Math.floor(s.progress*n));if(i!=a){const de=a;a=i;cambia(i,de)}}});
   return i=>irA(st.start+(st.end-st.start)*(i+.5)/n);
